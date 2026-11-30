@@ -1,0 +1,11 @@
+[package]
+name = "ed448-interop-reference"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+ed448-goldilocks-plus = "=0.18.1"
+hex = "=0.4.3"
+serde_json = "=1.0.145"
+shake = "=0.1.0"

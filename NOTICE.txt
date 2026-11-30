@@ -1,0 +1,15 @@
+DZen.Ed448
+
+Original C# implementation written from the mathematical algorithms in
+RFC 8032 sections 5.2 and 7.4-7.5, RFC 7748 section 4.2, and RFC 9591
+section 6.3. No third-party implementation source is incorporated.
+
+RFC 8032: S. Josefsson and I. Liusvaara, January 2017.
+RFC 7748: A. Langley, M. Hamburg, and S. Turner, January 2016.
+RFC 9591: D. Connolly, C. Komlo, I. Goldberg, and C. A. Wood, June 2024.
+RFC documents are published by the IETF Trust subject to their own terms.
+Tests contain factual hexadecimal test-vector data from these documents.
+The RFC documents and their prose are not distributed in this package.
+
+The fixed-width modular arithmetic helper is also maintained as source
+in DZen.P256 and DZen.Secp256k1. Packages have no dependency on each other.
