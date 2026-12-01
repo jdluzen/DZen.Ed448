@@ -10,8 +10,8 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <NoWarn>$(NoWarn);CS1591</NoWarn>
     <PackageId>DZen.Ed448</PackageId>
-    <Version>0.1.0-preview.2</Version>
-    <Description>Managed scalar edwards448 arithmetic and RFC 8032 Ed448/Ed448ph signatures. Experimental and unaudited.</Description>
+    <Version>1.0.0</Version>
+    <Description>Managed scalar edwards448 arithmetic and RFC 8032 Ed448/Ed448ph signatures. Automated review only; no independent cryptographic audit.</Description>
     <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/jdluzen/DZen.Ed448</RepositoryUrl>

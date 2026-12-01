@@ -41,13 +41,13 @@ dispatch paths. SHAKE256 may use platform acceleration independently.
 
 ## Installation
 
-The package ID is `DZen.Ed448`; the prepared version is `0.1.0-preview.2`.
+The package ID is `DZen.Ed448`; the prepared version is `1.0.0`.
 Package preparation does not imply publication to NuGet.org.
 Do not use `0.1.0-preview.1`; packages with that version may contain the older
 signer that rereads mutable inputs.
 
 ```powershell
-dotnet add package DZen.Ed448 --version 0.1.0-preview.2
+dotnet add package DZen.Ed448 --version 1.0.0
 ```
 
 The library targets **.NET 8.0** and is consumable from newer .NET targets.
@@ -116,7 +116,7 @@ byte[] encoded = point.ToBytes();
 
 ## Security considerations
 
-**Experimental and unaudited; not production-qualified.** Fixed-width,
+**Automated review only; no independent cryptographic audit.** Fixed-width,
 fixed-schedule source code is not a constant-time guarantee for .NET, its
 JIT, or any particular processor. No formal verification, generated-code
 timing review, or independent cryptographic audit has been performed.

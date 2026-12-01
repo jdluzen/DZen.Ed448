@@ -1,6 +1,7 @@
 # Security status
 
-Experimental, unaudited scalar implementation. Passing vectors does not
+Only automated review has been performed; there has been no independent
+cryptographic audit. Passing vectors does not
 establish production suitability or side-channel resistance. Arithmetic uses
 fixed-width limbs and fixed schedules for secret multiplication; the managed
 runtime does not guarantee constant-time execution or reliable erasure.
