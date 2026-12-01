@@ -15,6 +15,9 @@
     <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/jdluzen/DZen.Ed448</RepositoryUrl>
+    <PackageProjectUrl>$(RepositoryUrl)</PackageProjectUrl>
+    <Copyright>Copyright (c) 2026 Joe Dluzen</Copyright>
+    <PackageTags>cryptography;ed448;eddsa;elliptic-curve;rfc8032;rfc9591</PackageTags>
     <RepositoryType>git</RepositoryType>
     <IncludeSymbols>true</IncludeSymbols>
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
